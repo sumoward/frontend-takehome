@@ -1,0 +1,14 @@
+{
+  "name": "typescript-challenge-server",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "postinstall": "node generate-db.js",
+    "prestart": "node generate-db.js",
+    "start": "json-server --watch db.json --port 3001",
+    "generate": "node generate-db.js"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}
