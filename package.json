@@ -6,9 +6,26 @@
     "postinstall": "node generate-db.js",
     "prestart": "node generate-db.js",
     "start": "json-server --watch db.json --port 3001",
-    "generate": "node generate-db.js"
+    "generate": "node generate-db.js",
+    "dev:ui": "vite",
+    "dev": "concurrently -k -n api,ui \"npm start\" \"vite\"",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "dependencies": {
-    "json-server": "^0.17.4"
+    "json-server": "^0.17.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5"
   }
 }
