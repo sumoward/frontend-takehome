@@ -1,5 +1,7 @@
 # Submission — Ethyca Frontend Take-Home Challenge
 
+> **Wiki & Reflections:** See [`wiki/Home.md`](wiki/Home.md) and [`wiki/Lessons-Learned.md`](wiki/Lessons-Learned.md) for lessons learned on AI, TypeScript/Vite, and Ethyca's take-home challenges.
+
 ## 1. What I Built
 
 A TypeScript + React 19 + Vite **Privacy Request Dashboard** backed by the provided `json-server` mock REST API (`/privacy_requests` and `/policies`).
