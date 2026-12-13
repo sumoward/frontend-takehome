@@ -1,5 +1,7 @@
 # Ethyca Frontend Take-Home Challenge: Privacy Request Dashboard
 
+[![CI](https://github.com/sumoward/frontend-takehome/actions/workflows/ci.yml/badge.svg)](https://github.com/sumoward/frontend-takehome/actions/workflows/ci.yml) [![TypeScript](https://img.shields.io/badge/TypeScript-Vite-3178c6.svg)](package.json)
+
 ## Overview
 
 Build a simple dashboard for managing **privacy requests** — the kind of request a user submits to ask a company to access, delete, or export their personal data.
