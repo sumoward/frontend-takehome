@@ -84,3 +84,14 @@ We're looking at:
 - **TypeScript usage** — are types meaningful, or just `any` everywhere?
 - **Handling of edge cases** — what happens with missing data or failed requests?
 - **Judgment** — did you make sensible trade-offs given the time constraint?
+
+## Documentation
+
+- [Project wiki](https://github.com/sumoward/frontend-takehome/wiki)
+- [Contributing](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+
+## Licence
+
+MIT — see [LICENSE](LICENSE).
